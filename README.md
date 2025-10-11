@@ -1,6 +1,6 @@
 # 🏗️ AutoCAD Assignments – Engineering Graphics
 
-**Savitribai Phule Pune University | SE IT (2019 Course)**  
+**Savitribai Phule Pune University | FE IT (2019 Course)**  
 **GitHub Repo – First Year AutoCAD Practical Assignments**
 
 ---
@@ -67,7 +67,7 @@ Each folder corresponds to one assignment. Drawings are in **AutoCAD (.dwg)** fo
 
 ## 🙌 Author
 **Aaryan Bairagi**  
-SE IT | Savitribai Phule Pune University  
+FE IT | Savitribai Phule Pune University  
 GitHub: [@AaryanBairagi](https://github.com/AaryanBairagi)
 
 ---
